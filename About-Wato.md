@@ -1,4 +1,6 @@
+[About Otsuka](https://aio.co.id)
 # A. Welcome to the wato wiki!
+![Lapor](https://github.com/yufaza/wato/blob/main/Lapor.png)
 
 # B. Features
 
