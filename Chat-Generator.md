@@ -28,12 +28,12 @@ Tahapan berikut adalah cara membuat Chat Generator
 
 ![](https://github.com/yufaza/wato/blob/main/Wato.png)
 
-Contoh Gambar 11.1 Screenshoot Form Generate Code
+`Contoh Gambar 11.1 Screenshoot Form Generate Code`
 
 12. Hasil dari generate code adalah sebagai berikut 
 ![](https://github.com/yufaza/wato/blob/main/send%20now.png)
 
-Contoh Gambar 11.2 Screenshoot Hasil Generate Code
+`Contoh Gambar 11.2 Screenshoot Hasil Generate Code`
 
 13. Jika ingin mengirim langsung pesan silahkan klik send now
 14. Jika ingin menggunakan link generate silahkan salin linknya
