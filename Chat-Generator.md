@@ -1,4 +1,4 @@
-# Cara Membuat Chat Generator {#wato .task}
+# Cara Membuat Chat Generator 
 
 Fitur Chat Generator dapat digunakan untuk mengirim pesan tanpa harus menyimpan kontak dan dapat digunakan untuk mengenerate Link whatsapp dengan mudah
 
@@ -24,6 +24,9 @@ Tahapan berikut adalah cara membuat Chat Generator
 
 10. Pada Isian "Web Url / E-mail \(if any\)" silahkan isikan dengan alamat web/email anda namun ini bersifat optional
 
-11. Setelah Form terisi silahkan klik tombol " Generate Code "
+11. Setelah Form terisi silahkan klik tombol " Generate Code " 
 
+![](https://github.com/yufaza/wato/blob/main/Wato.png)
+
+contoh Gambar 11.1 Screenshoot Generate Code
 
