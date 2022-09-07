@@ -35,5 +35,5 @@ Tahapan berikut adalah cara membuat Chat Generator
 
 `Contoh Gambar 11.2 Screenshoot Hasil Generate Code`
 
-13. Jika ingin mengirim langsung pesan silahkan klik send now
+13. Jika ingin mengirim langsung pesan silahkan klik **SEND NOW**
 14. Jika ingin menggunakan link generate silahkan salin linknya
