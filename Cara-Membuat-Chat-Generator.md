@@ -1,0 +1,29 @@
+# Cara Membuat Chat Generator {#wato .task}
+
+Fitur Chat Generator dapat digunakan untuk mengirim pesan tanpa harus menyimpan kontak dan dapat digunakan untuk mengenerate Link whatsapp dengan mudah
+
+Tahapan berikut adalah cara membuat Chat Generator
+
+1.  Buka aplikasi browser pada komputer anda
+
+2.  Masukan alamat sebagai berikut : [https://www.wato.xyz/](https://www.wato.xyz/)
+
+3.  Tunggu beberapa saat sampai muncul tampilan pada browser anda
+
+4.  Pilih/Klik tombol **I'M DIGITAL MARKETER**
+
+5.  Pada Isian **WA To Country Code \*** silahkan pilih berdasarkan Kode negara anda
+
+6.  Pada Isian **WA To Number \*** silahkan isikan dengan Nomor whatsapp yang dituju
+
+7.  Pada Isian **WA To Header Text \*** Silahkan isikan dengan salam pembuka pesan
+
+8.  Pada Isian **WA To Body Message \*** Silahkan isikan dengan Keterangan/Informasi yang akan ada sampaikan
+
+9.  Pada Isian **WA To Footer Text \*** Silahkan isikan dengan salam penutup pesan
+
+10. Pada Isian "Web Url / E-mail \(if any\)" silahkan isikan dengan alamat web/email anda namun ini bersifat optional
+
+11. Setelah Form terisi silahkan klik tombol " Generate Code "
+
+
